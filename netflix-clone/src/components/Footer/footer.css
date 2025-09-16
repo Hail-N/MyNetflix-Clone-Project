@@ -1,0 +1,63 @@
+/* Outer footer container */
+.footer_outer_container {
+  width: 100vw; /* Full screen width */
+  background-color: #141414; /* Netflix black */
+  padding: 40px 20px;
+  font-family: 'Roboto', sans-serif;
+  color: #808080;
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* Inner wrapper for all content */
+.footer_inner_container {
+  width: 100%;
+  max-width: 1200px; /* keeps content aligned in large screens */
+  display: flex;
+  flex-direction: column; /* Column layout so icons are on top */
+  align-items: center;
+  gap: 5px;
+}
+
+/* Social icons on top */
+/* .footer_icons {
+  display: flex;
+  gap: 30px;
+  margin-right: auto;
+  color: white;
+} */
+
+ .footer_icons {
+  display: flex;
+  gap: 30px;
+  margin-right: 650px;
+  color: white;
+}
+
+
+.footer_icons a {
+  color: #fff;
+  font-size: 24px; /* slightly bigger for visibility */
+  transition: color 0.2s ease-in-out;
+}
+
+.footer_icons a:hover {
+  color: #b81d24; /* Netflix red hover */
+}
+
+/* Link columns below icons */
+.footer_data {
+  display: flex;
+  gap: 250px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.footer_data ul {
+  list-style: none;
+  padding: 0;
+}
+

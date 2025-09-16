@@ -1,0 +1,45 @@
+.row {
+  color: white;
+  margin-left: 0;
+  background-color:rgba(20, 20, 20, 20.95);
+}
+
+.row_posters {
+  display: flex;
+  overflow-y: hidden;
+  overflow-x: auto;        /* auto instead of scroll */
+  padding: 20px;
+
+  /* Hide scrollbar everywhere */
+  scrollbar-width: none;   /* Firefox */
+  -ms-overflow-style: none; /* IE and old Edge */
+}
+
+.row_posters::-webkit-scrollbar {
+  display: none;           /* Chrome, Safari, new Edge */
+}
+
+.row_poster {
+  object-fit: contain;
+  max-height: 150px;
+  transition: transform 450ms;
+  margin-right: 10px;
+  border-radius: 4px;
+   scrollbar-width: none;   
+}
+
+.row_poster:hover {
+  transform: scale(1.08);
+}
+
+.row_posterLarge {
+  max-height: 250px;
+}
+
+.row_posterLarge:hover {
+  transform: scale(1.09);
+}
+
+.row_posters::-webkit-scrollbar {
+  display: none;             /* Chrome, Safari, new Edge */
+}
